@@ -8,3 +8,6 @@
 # toto
 # toto
 
+= Test =
+
+truc
