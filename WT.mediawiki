@@ -3,3 +3,8 @@
 * test
 * test
 
+== WikiText other ==
+
+# toto
+# toto
+
