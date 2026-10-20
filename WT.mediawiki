@@ -1,13 +1,19 @@
-== WikiText page ==
+= Test1 =
+
+== Section1 ==
 
 * test
 * test
+* test
 
-== WikiText other ==
+== Section2 ==
 
-# toto
-# toto
+# foo
+# bar
 
-= Test =
+= Test2 =
 
-truc
+== Third ==
+
+=== Tata ===
+
