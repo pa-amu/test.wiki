@@ -1,6 +1,6 @@
 # Foo
 
-[[_TOC_]]
+[TOC]
 
 ## Bar
 
