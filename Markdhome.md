@@ -1,5 +1,7 @@
 # Foo
 
+[[_TOC_]]
+
 ## Bar
 
 ### Toto
